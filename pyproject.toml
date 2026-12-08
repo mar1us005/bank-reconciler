@@ -9,6 +9,7 @@ description = "Potrivirea plăților din extrasul bancar cu facturile emise, cu 
 readme = "README.md"
 requires-python = ">=3.11"
 authors = [{ name = "Dicusară Marius" }]
+license = "MIT"
 dependencies = [
     "openpyxl>=3.1",
 ]
