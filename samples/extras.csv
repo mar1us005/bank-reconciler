@@ -1,0 +1,8 @@
+data;suma;platitor;cod_fiscal;destinatia
+02.12.2026;5 000,00;Alfa Tehnic SRL;1000000000011;Plata pentru factura FAC-0101 conform contract
+02.12.2026;1 200,00;Beta Comert SRL;1000000000022;Achitare factura nr. 102
+03.12.2026;3 450,00;Gama Grup SRL;1000000000033;Plata servicii decembrie
+03.12.2026;2 750,50;S.R.L. Delta Soft;;Plata marfa
+04.12.2026;900,00;Omega Service SRL;1000000000055;Avans
+04.12.2026;-1 500,00;Furnizor Exemplu SRL;1000000000099;Plata catre furnizor
+05.12.2026;800,00;Beta Comert SRL;1000000000022;Plata FAC-0106
