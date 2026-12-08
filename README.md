@@ -86,4 +86,4 @@ ruff check src tests
 amount, and multi-invoice combinations, each match with a confidence level and a human-readable explanation.
 Partial payments, legal-form-insensitive name matching, Excel report. 20 tests, CI with GitHub Actions.
 
-Autor: **Dicusară Marius**
+Autor: **Dicusară Marius** · Licență: [MIT](LICENSE)
